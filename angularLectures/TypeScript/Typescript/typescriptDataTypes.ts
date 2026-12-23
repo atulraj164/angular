@@ -88,7 +88,7 @@ let product:Products[]=[
     {
     name:"shoes",
     quantity:99,
-    isAvailable:true
+    isAvailable:false
 },
 {
     name:"purse",
@@ -101,5 +101,3 @@ let product:Products[]=[
     isAvailable:true
 }
 ]
-
-console.log(product);
