@@ -55,7 +55,7 @@ let product = [
     {
         name: "shoes",
         quantity: 99,
-        isAvailable: true
+        isAvailable: false
     },
     {
         name: "purse",
@@ -69,3 +69,17 @@ let product = [
     }
 ];
 console.log(product);
+//function
+function caluclateDiscount(price, discount) {
+    let dis = price / 100 * discount;
+    return price - discount;
+}
+;
+let discountedPrice = caluclateDiscount(100, 10);
+console.log(discountedPrice);
+//arrow function
+let calculatetax = ((a, b) => {
+    return a + (a / 100 * b);
+});
+let taxscc = calculatetax(12, 2);
+console.log(taxscc);
