@@ -1,5 +1,4 @@
 "use strict";
-console.log("hello");
 let response = 989;
 console.log(response);
 let response2 = "djfjf";
@@ -83,3 +82,40 @@ let calculatetax = ((a, b) => {
 });
 let taxscc = calculatetax(12, 2);
 console.log(taxscc);
+//array destructuring
+let destarr = ["vickky", 45, "difj"];
+let [personaname, age, city] = destarr;
+console.log(personaname, age, city);
+//rest operator to storeALL LEFTVALUES
+destarr = [12, "dknf", "sflkn", 3];
+let [ag, ...rest] = destarr;
+console.log(ag);
+console.log(rest);
+//object destructuring
+let book = {
+    bookname: "bookofwisdom",
+    pages: 34,
+    isAvailable: true
+};
+//withought object destructuring
+let bname = book.bookname;
+let bpages = book.pages;
+let bavaibaility = book.isAvailable;
+console.log(bname, bpages, bavaibaility);
+//with object destructuring
+let { bookname, pages, isAvailable } = book;
+console.log(bookname, pages, isAvailable);
+//defaultvalues
+let { category, discount = 0 } = { category: "books" };
+console.log(category, discount);
+//nested destructuring
+let userdetail = {
+    userid: 1,
+    username: "raj",
+    userAddress: {
+        seher: "darbhanga",
+        society: "gokuldham"
+    }
+};
+let { userid, username, userAddress: { seher, society } } = userdetail;
+console.log(userid, username, seher, society);
